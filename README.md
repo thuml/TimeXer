@@ -2,6 +2,8 @@
 
 This repo is the official implementation for the paper: [TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2402.19072).
 
+**Paper Correction:**  With recent advances in reviewing capabilities of LLMs, we identified several averaging and transcription errors that had previously gone unnoticed in TimeXer. We corrected the Traffic averages of TiDE and DLinear in Table 11. We also corrected a few transcription errors, including TiDE's ECL MAE (0.244 to 0.344) in Table 3 and iTransformer's 192-step MSE on ETTm1 (0.387 to 0.377) in Table 12. The overall performance and main conclusions remain unchanged. We sincerely apologize for these errors and any impact they may have had on subsequent research.
+
 ## Introduction
 This paper focuses on forecasting with exogenous variables which is a practical forecasting paradigm applied extensively in real scenarios. TimeXer empower the canonical Transformer with the ability to reconcile endogenous and exogenous information without any architectural modifications and achieves consistent state-of-the-art performance on twelve real-world forecasting benchmarks.
 
